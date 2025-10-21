@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Stone Carvings",
+    "category": "Traditional",
+    "image": "/images/arts/stone-carving.jpg",
+    "description": "Intricate carvings inspired by Angkor temples, made by skilled local artisans."
+  },
+  {
+    "id": 2,
+    "title": "Silk Weaving",
+    "category": "Textile",
+    "image": "/images/arts/silk.jpg",
+    "description": "Handwoven silk scarves and garments using natural dyes and ancient techniques."
+  },
+  {
+    "id": 3,
+    "title": "Wood Carvings",
+    "category": "Handicraft",
+    "image": "/images/arts/wood.jpg",
+    "description": "Beautiful wooden Buddha statues and decorative pieces handcrafted by locals."
+  },
+  {
+    "id": 4,
+    "title": "Pottery",
+    "category": "Traditional",
+    "image": "/images/arts/pottery.jpg",
+    "description": "Clay pottery made using ancient Khmer designs and methods."
+  }
+]

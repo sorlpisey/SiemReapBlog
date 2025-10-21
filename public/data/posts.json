@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "title": "Siem Reap Weekend Guide",
+    "slug": "Siem Reap-weekend-guide",
+    "excerpt": "Pepper farms, riverside sunsets, and hidden cafes.",
+    "author": "SorlPisey",
+    "date": "2025-08-20",
+    "tags": ["travel", "cambodia", "Siem Reap"],
+    "cover": "/images/bg.jpg",
+    "category": "Temple",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/bg.jpg"
+    ],
+    "content": "Siem Reap is a charming riverside town in Cambodia known for its pepper farms and relaxed atmosphere. Spend your weekend exploring the local markets, enjoying fresh seafood by the river, and visiting nearby pepper plantations. Don't miss the stunning sunsets over the river, best enjoyed from one of the many cafes lining the waterfront.",
+    "isfeatured": "yes"
+  },
+  {
+    "id": 2,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-08-18",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero.jpg",
+    "category": "Temple",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.Afternoons are perfect for cafes, galleries, and night market snacks.Happy Family Angkor Tours is a specialized tour based in Siem Reap, Cambodia, dedicated to creating unforgettable experiences for families exploring the ancient wonders of Angkor Wat",
+      "Our expert local guides provide engaging storytelling, Intractive experiences, and personalized itineraries to ensure a stress-free and enjoyable tripe. and with a strong focus on safety, cultural respect, and family-friendly activities.",
+      "Happy Family Angkor Tour offers private and small-group tour designed to create lifelong memories. Let us take care of the details while you and your love ones immerse yourselves in the magic of Cambodia."
+    ],
+     "isfeatured": "yes"
+  },
+   {
+    "id": 3,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-08-18",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero2.jpg",
+    "category": "Temple",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero4.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "yes"
+  },
+  {
+    "id": 4,
+    "title": "Siem Reap Weekend Guide",
+    "slug": "Siem Reap-weekend-guide",
+    "excerpt": "Pepper farms, riverside sunsets, and hidden cafes.",
+    "author": "SorlPisey",
+    "date": "2025-08-20",
+    "category": "Temple",
+    "tags": ["travel", "cambodia", "Siem Reap"],
+    "cover": "/images/hero3.jpg","location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/bg.jpg"
+           
+    ],
+    "content": "Siem Reap is a charming riverside town in Cambodia known for its pepper farms and relaxed atmosphere. Spend your weekend exploring the local markets, enjoying fresh seafood by the river, and visiting nearby pepper plantations. Don't miss the stunning sunsets over the river, best enjoyed from one of the many cafes lining the waterfront.",
+     "isfeatured": "yes"
+  },
+  {
+    "id": 5,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-08-18",
+    "category": "Temple",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero4.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "yes"
+  },
+   {
+    "id": 6,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-08-18",
+    "category": "food",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "yes"
+  },
+  {
+    "id": 7,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-18",
+    "category": "lifestyle",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner3.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 8,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner2.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 9,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner2.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 10,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/bg.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 11,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 12,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner4.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 13,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner4.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 14,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner2.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 15,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/hero2.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  },
+  {
+    "id": 16,
+    "title": "Siem Reap After Sunrise",
+    "slug": "siem-reap-after-sunrise",
+    "excerpt": "Beyond Angkor Wat: food courts, bike loops, and art lanes.",
+    "author": "SorlPisey",
+    "date": "2025-09-11",
+    "category": "culture",
+    "tags": ["travel", "cambodia", "siem-reap"],
+    "cover": "/images/banner4.jpg",
+    "location":"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977984!2d103.86441077586153!3d13.41247450505756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1755938767487!5m2!1sen!2skh",
+    "images": [
+        "/images/hero2.jpg",
+        "/images/hero3.jpg",
+        "/images/hero.jpg"
+    ],
+    "content": [
+      "Start early for sunrise, then avoid the crowds by exploring lesser-known temples.",
+      "Afternoons are perfect for cafes, galleries, and night market snacks."
+    ],
+     "isfeatured": "no"
+  }
+]

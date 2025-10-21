@@ -1,0 +1,12 @@
+body {
+  width: 100%;
+  overflow-x: hidden;
+  
+}
+@import "tailwindcss";
+
+.bg-map {
+  background-image: url('/images/map.jpg');
+  background-size: cover;
+  background-position: center;
+}
